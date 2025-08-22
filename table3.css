@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(210, 210, 210);
+}
+table{
+    border-collapse: collapse;
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    box-shadow: 20px 20px 20px rgba(0,0,0,0.4);
+    height: 50%;
+    
+    
+}
+th, td{
+    text-align: center;
+    height: 30px;
+    width: 150px;
+}
+
+tr:nth-child(even){
+    background-color: rgb(211, 211, 211);
+}
+tr:nth-child(odd){
+    background-color: white;
+}
+table,th{
+    background-color: skyblue;
+    border-radius: 10px 10px 0px 0px;
+}
+table span {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 18px;  /* rounded like a button */
+  font-weight: bold;
+  font-size: 13px;
+  color: #fff; 
+ }
+ .pending {
+  background-color: orange;
+ }
+ .open {
+  background-color: green;
+}
+
+.close {
+  background-color: red;
+}
+caption{
+    padding-bottom: 5px;
+    font-size: medium;
+    font-weight: bold;
+}

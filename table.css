@@ -1,0 +1,33 @@
+td,th{
+    border: none;
+    text-align: center;
+    height: 30px;
+    width: 150px;
+    
+}
+    
+
+
+table{
+    border-collapse: collapse;
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    box-shadow: 20px 20px 20px rgba(0,0,0,0.4);
+    
+}
+th{
+    background-color: rgb(210, 210, 210);
+    
+}   
+tr{
+    background-color: rgb(100, 100, 140);
+}
+tr:hover{
+  background-color: lightgreen;
+  color: black;
+}
+th:hover{
+  background-color: lightgreen;
+  color: black;
+}
